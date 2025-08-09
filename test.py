@@ -18,9 +18,7 @@ from phi.model.google import Gemini
 
 # from groq import Groq
 
-# client = Groq(
-#     api_key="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",
-# )
+
 
 # chat_completion = client.chat.completions.create(
 #     messages=[
