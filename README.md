@@ -67,6 +67,12 @@ Study Buddy integrates cutting-edge AI and machine learning to create an adaptiv
 
 ---
 
+
+college--buddy34.streamlit.app/
+
+
+
+
 **Empower your learning with AI. Elevate your career with Study Buddy!** 🚀
 
 
